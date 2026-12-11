@@ -4,10 +4,7 @@ An interactive 3D developer portfolio built with React, Three.js, React Three Fi
 
 ## Quick Start
 
-```bash
-npm install
-npm run dev
-```
+https://dishachalwadi.vercel.app/
 
 ## Editing Your Personal Information
 
