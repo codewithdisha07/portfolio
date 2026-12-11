@@ -72,9 +72,9 @@ export default function RecruiterMode({
             >
               {PROFILE.roleTitle}
             </div>
-            <h1>{PROFILE.name}</h1>
+            <h1>Hey, I'M</h1>
             <div style={{ fontWeight: 600, color: '#93c5fd', marginBottom: 10 }}>
-              {PROFILE.subtitle}
+              Aspiring Software Engineer | Full-Stack Development, AI & Cybersecurity
             </div>
             <p style={{ color: 'var(--text-secondary)', lineHeight: 1.6, margin: 0 }}>
               {PROFILE.bioShort}
