@@ -1,0 +1,32 @@
+:root {
+  --bg-void: #030614;
+  --bg-deep: #070b1e;
+  --bg-panel: rgba(8, 14, 34, 0.78);
+  --bg-panel-solid: #0a1026;
+  --bg-glass-hover: rgba(18, 28, 62, 0.88);
+
+  --neon-cyan: #00f0ff;
+  --neon-blue: #3b82f6;
+  --neon-purple: #a855f7;
+  --neon-magenta: #ec4899;
+  --neon-gold: #fbbf24;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border-glow: rgba(0, 240, 255, 0.28);
+  --border-subtle: rgba(148, 163, 184, 0.16);
+
+  --font-display: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --shadow-neon: 0 0 24px rgba(0, 240, 255, 0.25), 0 10px 30px rgba(2, 6, 23, 0.7);
+  --shadow-purple: 0 0 28px rgba(168, 85, 247, 0.28);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+}
+
