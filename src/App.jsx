@@ -282,7 +282,7 @@ export default function App() {
               >
                 <div className="intro-badge">
                   <Sparkles size={13} />
-                  <span>AIVERSE • 3D DEVELOPER UNIVERSE</span>
+                  <span>3D INTERACTIVE PORTFOLIO</span>
                 </div>
                 <p className="intro-greeting">{PROFILE.greeting}</p>
                 <h1 className="intro-title">{PROFILE.headline}</h1>

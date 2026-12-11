@@ -67,9 +67,10 @@ export default function RecruiterMode({
                 fontSize: '0.78rem',
                 letterSpacing: '0.14em',
                 color: 'var(--neon-cyan)',
+                textTransform: 'uppercase',
               }}
             >
-              {PROFILE.greeting}
+              {PROFILE.roleTitle}
             </div>
             <h1>{PROFILE.name}</h1>
             <div style={{ fontWeight: 600, color: '#93c5fd', marginBottom: 10 }}>
