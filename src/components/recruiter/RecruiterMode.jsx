@@ -70,9 +70,9 @@ export default function RecruiterMode({
                 textTransform: 'uppercase',
               }}
             >
-              {PROFILE.roleTitle}
+              Hey, I'M
             </div>
-            <h1>Hey, I'M</h1>
+            <h1>{PROFILE.name}</h1>
             <div style={{ fontWeight: 600, color: '#93c5fd', marginBottom: 10 }}>
               Aspiring Software Engineer | Full-Stack Development, AI & Cybersecurity
             </div>
